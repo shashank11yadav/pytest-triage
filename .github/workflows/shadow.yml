@@ -87,5 +87,13 @@ jobs:
             echo "No new predictions."
           else
             git commit -m "Shadow run $(date -u +%Y-%m-%d)"
-            git push
+            # main can move while this runs when a merge lands. Only this job writes these files,
+            # so rebasing onto the new main and pushing again is safe.
+            for attempt in 1 2 3; do
+              git push && exit 0
+              sleep $((attempt * 10))
+              git pull --rebase --quiet origin main
+            done
+            echo "::error::could not push the shadow results after 3 tries"
+            exit 1
           fi
