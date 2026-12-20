@@ -1,6 +1,6 @@
 {
   "backtest": {
-    "at": "2026-12-19T11:57:19+00:00",
+    "at": "2026-12-20T12:05:24+00:00",
     "closed_as_duplicate": [
       14995,
       14997,
@@ -194,9 +194,9 @@
     "triaged_with_a_shown_label": 7
   },
   "prospective": {
-    "at": "2026-12-19T11:57:19+00:00",
+    "at": "2026-12-20T12:05:24+00:00",
     "closed_as_duplicate": [],
-    "cost_usd_total": 0.1545,
+    "cost_usd_total": 0.159,
     "flagged_and_closed_duplicate": [],
     "flagged_duplicate": [
       15221,
@@ -207,7 +207,7 @@
       15565,
       15606
     ],
-    "issues_with_a_shown_label": 7,
+    "issues_with_a_shown_label": 8,
     "labels": {
       "labels": {
         "topic: collection": {
@@ -226,7 +226,7 @@
           "f1": 0.0,
           "precision": 0.0,
           "recall": 0.0,
-          "support": 1
+          "support": 2
         },
         "topic: parametrize": {
           "f1": 0.0,
@@ -244,7 +244,7 @@
           "f1": 0.0,
           "precision": 0.0,
           "recall": 0.0,
-          "support": 4
+          "support": 5
         },
         "type: docs": {
           "f1": 0.0,
@@ -274,7 +274,7 @@
           "f1": 0.0,
           "precision": 0.0,
           "recall": 0.0,
-          "support": 0
+          "support": 1
         }
       },
       "macro_f1": 0.0,
@@ -295,14 +295,14 @@
           "support": 0
         },
         "topic: fixtures": {
-          "f1": 1.0,
+          "f1": 0.6666666666666666,
           "precision": 1.0,
-          "recall": 1.0,
-          "support": 1
+          "recall": 0.5,
+          "support": 2
         },
         "topic: parametrize": {
-          "f1": 0.6666666666666666,
-          "precision": 0.5,
+          "f1": 0.5,
+          "precision": 0.3333333333333333,
           "recall": 1.0,
           "support": 1
         },
@@ -313,10 +313,10 @@
           "support": 0
         },
         "type: bug": {
-          "f1": 0.8,
+          "f1": 0.7272727272727272,
           "precision": 0.6666666666666666,
-          "recall": 1.0,
-          "support": 4
+          "recall": 0.8,
+          "support": 5
         },
         "type: docs": {
           "f1": 0.0,
@@ -343,28 +343,28 @@
           "support": 0
         },
         "type: regression": {
-          "f1": 0.0,
-          "precision": 0.0,
-          "recall": 0.0,
-          "support": 0
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1
         }
       },
-      "macro_f1": 0.3606060606060606,
-      "micro_f1": 0.64
+      "macro_f1": 0.39944903581267216,
+      "micro_f1": 0.5999999999999999
     },
     "latency_p50_s": 2.91,
     "latency_p95_s": 4.31,
-    "maintainer_triaged": 10,
+    "maintainer_triaged": 11,
     "needs_info": {
       "f1": 0.0,
       "precision": 0.0,
       "recall": 0.0
     },
-    "predicted": 69,
-    "predicted_before_any_maintainer_label": 59,
+    "predicted": 71,
+    "predicted_before_any_maintainer_label": 60,
     "routed_to_human": 0,
     "since": "2026-10-15T06:36:43Z",
-    "still_untriaged": 59,
-    "triaged_with_a_shown_label": 0
+    "still_untriaged": 60,
+    "triaged_with_a_shown_label": 1
   }
 }
