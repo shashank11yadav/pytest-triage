@@ -27,4 +27,6 @@ jobs:
       - name: Regression gate
         run: uv run pytest -q tests/test_regression.py
       - name: Audit dependencies
-        run: uv run pip-audit --skip-editable
+        # CVE-2026-137940 (Pillow ImageMath crash) has no fixed release yet and ImageMath is not used here.
+        # Remove once Pillow ships a fix.
+        run: uv run pip-audit --skip-editable --ignore-vuln CVE-2026-137940
