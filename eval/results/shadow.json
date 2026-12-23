@@ -1,6 +1,6 @@
 {
   "backtest": {
-    "at": "2026-12-22T13:54:57+00:00",
+    "at": "2026-12-23T13:40:09+00:00",
     "closed_as_duplicate": [
       14995,
       14997,
@@ -194,9 +194,9 @@
     "triaged_with_a_shown_label": 7
   },
   "prospective": {
-    "at": "2026-12-22T13:54:57+00:00",
+    "at": "2026-12-23T13:40:09+00:00",
     "closed_as_duplicate": [],
-    "cost_usd_total": 0.1681,
+    "cost_usd_total": 0.1751,
     "flagged_and_closed_duplicate": [],
     "flagged_duplicate": [
       15221,
@@ -205,7 +205,8 @@
       15435,
       15483,
       15565,
-      15606
+      15606,
+      15703
     ],
     "issues_with_a_shown_label": 9,
     "labels": {
@@ -360,11 +361,11 @@
       "precision": 0.0,
       "recall": 0.0
     },
-    "predicted": 75,
-    "predicted_before_any_maintainer_label": 62,
+    "predicted": 78,
+    "predicted_before_any_maintainer_label": 65,
     "routed_to_human": 0,
     "since": "2026-10-15T06:36:43Z",
-    "still_untriaged": 62,
+    "still_untriaged": 65,
     "triaged_with_a_shown_label": 2
   }
 }
