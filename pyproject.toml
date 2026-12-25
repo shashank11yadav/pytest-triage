@@ -5,7 +5,7 @@ description = "Shadow-mode triage agent for pytest-dev/pytest issues: labels, du
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "fastembed>=0.9.1",
+    "fastembed>=0.10.0",
     "httpx>=0.29.0",
     "numpy>=2.5.3",
     "python-dotenv>=1.2.4",
