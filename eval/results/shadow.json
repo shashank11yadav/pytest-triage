@@ -1,6 +1,6 @@
 {
   "backtest": {
-    "at": "2026-12-25T13:38:41+00:00",
+    "at": "2026-12-26T12:55:39+00:00",
     "closed_as_duplicate": [
       14995,
       14997,
@@ -194,11 +194,11 @@
     "triaged_with_a_shown_label": 7
   },
   "prospective": {
-    "at": "2026-12-25T13:38:41+00:00",
+    "at": "2026-12-26T12:55:39+00:00",
     "closed_as_duplicate": [
       15703
     ],
-    "cost_usd_total": 0.1822,
+    "cost_usd_total": 0.1911,
     "flagged_and_closed_duplicate": [
       15703
     ],
@@ -210,9 +210,10 @@
       15483,
       15565,
       15606,
-      15703
+      15703,
+      15761
     ],
-    "issues_with_a_shown_label": 9,
+    "issues_with_a_shown_label": 10,
     "labels": {
       "labels": {
         "topic: collection": {
@@ -357,7 +358,7 @@
       "macro_f1": 0.36363636363636365,
       "micro_f1": 0.5454545454545455
     },
-    "latency_p50_s": 2.88,
+    "latency_p50_s": 2.87,
     "latency_p95_s": 4.3,
     "maintainer_triaged": 13,
     "needs_info": {
@@ -365,11 +366,11 @@
       "precision": 0.0,
       "recall": 0.0
     },
-    "predicted": 81,
-    "predicted_before_any_maintainer_label": 68,
+    "predicted": 85,
+    "predicted_before_any_maintainer_label": 72,
     "routed_to_human": 0,
     "since": "2026-10-15T06:36:43Z",
-    "still_untriaged": 68,
+    "still_untriaged": 72,
     "triaged_with_a_shown_label": 2
   }
 }
