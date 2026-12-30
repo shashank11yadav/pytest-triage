@@ -1,6 +1,6 @@
 {
   "backtest": {
-    "at": "2026-12-29T14:56:51+00:00",
+    "at": "2026-12-30T14:13:31+00:00",
     "closed_as_duplicate": [
       14995,
       14997,
@@ -194,11 +194,12 @@
     "triaged_with_a_shown_label": 7
   },
   "prospective": {
-    "at": "2026-12-29T14:56:51+00:00",
+    "at": "2026-12-30T14:13:31+00:00",
     "closed_as_duplicate": [
-      15703
+      15703,
+      15815
     ],
-    "cost_usd_total": 0.2172,
+    "cost_usd_total": 0.2244,
     "flagged_and_closed_duplicate": [
       15703
     ],
@@ -213,7 +214,7 @@
       15703,
       15761
     ],
-    "issues_with_a_shown_label": 11,
+    "issues_with_a_shown_label": 13,
     "labels": {
       "labels": {
         "topic: collection": {
@@ -366,11 +367,11 @@
       "precision": 0.0,
       "recall": 0.0
     },
-    "predicted": 97,
-    "predicted_before_any_maintainer_label": 84,
+    "predicted": 100,
+    "predicted_before_any_maintainer_label": 87,
     "routed_to_human": 0,
     "since": "2026-10-15T06:36:43Z",
-    "still_untriaged": 84,
+    "still_untriaged": 87,
     "triaged_with_a_shown_label": 2
   }
 }
